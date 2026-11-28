@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "27 Nov 2026",
-  "syncedAt": "2026-11-27T17:51:00.046Z",
+  "feedUpdated": "28 Nov 2026",
+  "syncedAt": "2026-11-28T16:37:59.828Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 5,
-    "fedTotal": -1
+    "fragTotal": 4,
+    "fedTotal": -2
   },
   "feed": [
     {
@@ -23,20 +23,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "26 Nov 2026",
-      "headline": "UK to pay 'participation' fee to deliver EU deals",
-      "ai": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "25 Nov 2026",
       "headline": "Clashing political visions reflect a divided Spain ahead of election",
       "ai": "Sunday’s election could see a far-right party enter the Spanish government for first time.",
@@ -52,17 +38,17 @@
     },
     {
       "date": "27 Nov 2026",
-      "headline": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
-      "ai": "Caught between by rising costs and price regulations, French booksellers are closing at a record pace, depriving new authors of vital shelf space.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
+      "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "ai": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "FRA"
+        "ESP"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html"
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "27 Nov 2026",
@@ -96,20 +82,6 @@
     },
     {
       "date": "27 Nov 2026",
-      "headline": "Leaders clash in final Spain election debate as housing dominates run-in",
-      "ai": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "27 Nov 2026",
       "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
       "ai": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
       "frag": "",
@@ -135,6 +107,20 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq772vedgepro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "27 Nov 2026",
+      "headline": "Leaders clash in final Spain election debate as housing dominates run-in",
+      "ai": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "27 Nov 2026",
@@ -177,6 +163,20 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/cw5y188vzxn8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "28 Nov 2026",
+      "headline": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+      "ai": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
     }
   ]
 }
