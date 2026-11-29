@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "28 Nov 2026",
-  "syncedAt": "2026-11-28T16:37:59.828Z",
+  "feedUpdated": "29 Nov 2026",
+  "syncedAt": "2026-11-29T16:43:53.842Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 4,
@@ -37,9 +37,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Nov 2026",
-      "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "ai": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+      "date": "29 Nov 2026",
+      "headline": "Polls open in Spanish general election",
+      "ai": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -48,7 +48,7 @@
         "ESP"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "27 Nov 2026",
@@ -95,20 +95,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "26 Nov 2026",
-      "headline": "France's political mainstream risks presidential vote debacle with no clear candidate",
-      "ai": "Hard-right and hard-left candidates dominate the polls ahead of next year's presidential election.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq772vedgepro?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "27 Nov 2026",
       "headline": "Leaders clash in final Spain election debate as housing dominates run-in",
       "ai": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
@@ -151,6 +137,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "29 Nov 2026",
+      "headline": "Why Spain's election is so important",
+      "ai": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "date": "23 Nov 2026",
       "headline": "Who is taking part in France's recent street protests?",
       "ai": "President Macron has blamed the unrest on the radical left, but who are the protesters and what are they fighting for?",
@@ -165,9 +165,9 @@
       "url": "https://www.bbc.co.uk/news/videos/cw5y188vzxn8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "28 Nov 2026",
-      "headline": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-      "ai": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+      "date": "29 Nov 2026",
+      "headline": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "ai": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -176,7 +176,7 @@
         "ESP"
       ],
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
     }
   ]
 }
