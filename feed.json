@@ -1,12 +1,26 @@
 {
-  "feedUpdated": "29 Nov 2026",
-  "syncedAt": "2026-11-29T16:43:53.842Z",
+  "feedUpdated": "30 Nov 2026",
+  "syncedAt": "2026-11-30T20:49:59.474Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 4,
-    "fedTotal": -2
+    "fragTotal": 6,
+    "fedTotal": -3
   },
   "feed": [
+    {
+      "date": "30 Nov 2026",
+      "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "ai": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "FRA"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "27 Nov 2026",
       "headline": "EU leaders fail to bridge budget splits as talks stall",
@@ -37,9 +51,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "29 Nov 2026",
-      "headline": "Polls open in Spanish general election",
-      "ai": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+      "date": "30 Nov 2026",
+      "headline": "What Spain's election means for Europe",
+      "ai": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -48,7 +62,35 @@
         "ESP"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Nov 2026",
+      "headline": "Spain's likely new leader looks to his right as coalition looms",
+      "ai": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "29 Nov 2026",
+      "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "ai": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GRC"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "27 Nov 2026",
@@ -109,9 +151,9 @@
       "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Nov 2026",
-      "headline": "Who to watch in Spain's election race",
-      "ai": "As Spaniards go to the polls on Sunday, these are the key political figures aiming to take power in Spain's next government.",
+      "date": "30 Nov 2026",
+      "headline": "The winners and losers in Spain's election",
+      "ai": "Alberto Núñez Feijóo is Spain's likely next prime minister after voters ended the eight-year rule of Pedro Sánchez’s on Sunday.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -135,48 +177,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "29 Nov 2026",
-      "headline": "Why Spain's election is so important",
-      "ai": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "23 Nov 2026",
-      "headline": "Who is taking part in France's recent street protests?",
-      "ai": "President Macron has blamed the unrest on the radical left, but who are the protesters and what are they fighting for?",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cw5y188vzxn8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "29 Nov 2026",
-      "headline": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-      "ai": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
     }
   ]
 }
