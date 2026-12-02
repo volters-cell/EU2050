@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "30 Nov 2026",
-  "syncedAt": "2026-11-30T20:49:59.474Z",
+  "feedUpdated": "2 Dec 2026",
+  "syncedAt": "2026-12-02T05:24:26.209Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 6,
-    "fedTotal": -3
+    "fragTotal": 4,
+    "fedTotal": -2
   },
   "feed": [
     {
@@ -22,24 +22,9 @@
       "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Nov 2026",
-      "headline": "EU leaders fail to bridge budget splits as talks stall",
-      "ai": "Aid for Ukraine was among the disputes as EU members hope to conclude talks by the end of the year.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
-      "countries": [
-        "UKR",
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gnm3m9deno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "25 Nov 2026",
-      "headline": "Clashing political visions reflect a divided Spain ahead of election",
-      "ai": "Sunday’s election could see a far-right party enter the Spanish government for first time.",
+      "date": "30 Nov 2026",
+      "headline": "Hopeful. Fearful. Spanish voters divided on poll result",
+      "ai": "Spanish voters have reacted to its election result, with People's Party supporters expressing hope, and those on the left sharing their concerns.",
       "frag": "Reinforces fragmentation",
       "fed": "Delays federal progress",
       "fragWeight": 2,
@@ -48,7 +33,36 @@
         "ESP"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "1 Dec 2026",
+      "headline": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "ai": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Nov 2026",
+      "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+      "ai": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "EST",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "30 Nov 2026",
@@ -66,8 +80,8 @@
     },
     {
       "date": "30 Nov 2026",
-      "headline": "Spain's likely new leader looks to his right as coalition looms",
-      "ai": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "ai": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -76,7 +90,7 @@
         "ESP"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "29 Nov 2026",
@@ -93,9 +107,51 @@
       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Nov 2026",
-      "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "ai": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+      "date": "1 Dec 2026",
+      "headline": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "ai": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Nov 2026",
+      "headline": "Who are Spain's People's Party and what do they stand for?",
+      "ai": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "29 Nov 2026",
+      "headline": "Why Spain's election is so important",
+      "ai": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "26 Nov 2026",
+      "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+      "ai": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -105,78 +161,22 @@
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Nov 2026",
-      "headline": "Brazil pushes back on Macron calling its meat 'doped'",
-      "ai": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
+      "date": "2 Dec 2026",
+      "headline": "Trump Removes Longtime Sanctions on Azerbaijan",
+      "ai": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "FRA",
-        "BEL"
+        "ARM",
+        "AZE"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "27 Nov 2026",
-      "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-      "ai": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "27 Nov 2026",
-      "headline": "Leaders clash in final Spain election debate as housing dominates run-in",
-      "ai": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
-      "headline": "The winners and losers in Spain's election",
-      "ai": "Alberto Núñez Feijóo is Spain's likely next prime minister after voters ended the eight-year rule of Pedro Sánchez’s on Sunday.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "27 Nov 2026",
-      "headline": "Spanish election: What you need to know and what's at stake",
-      "ai": "After eight years of Socialist-led rule, snap elections are taking place on Sunday with conservative Alberto Núñez Feijóo vying to win office.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html"
     }
   ]
 }
