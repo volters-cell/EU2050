@@ -1,39 +1,86 @@
 {
-  "feedUpdated": "2 Dec 2026",
-  "syncedAt": "2026-12-02T05:24:26.209Z",
+  "feedUpdated": "3 Dec 2026",
+  "syncedAt": "2026-12-03T09:49:29.715Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 4,
-    "fedTotal": -2
+    "fragTotal": 0,
+    "fedTotal": 0
   },
   "feed": [
     {
-      "date": "30 Nov 2026",
-      "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "ai": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
+      "date": "3 Dec 2026",
+      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "ai": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "FRA"
+        "UKR",
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "30 Nov 2026",
-      "headline": "Hopeful. Fearful. Spanish voters divided on poll result",
-      "ai": "Spanish voters have reacted to its election result, with People's Party supporters expressing hope, and those on the left sharing their concerns.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
+      "date": "2 Dec 2026",
+      "headline": "Rubio warns Ukraine war risks spreading into other countries",
+      "ai": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "ESP"
+        "BEL",
+        "UKR"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2 Dec 2026",
+      "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "ai": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS",
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2 Dec 2026",
+      "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "ai": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "GBR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "1 Dec 2026",
+      "headline": "Trump given ‘magnificent’ rug with his face on it",
+      "ai": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "AZE"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "1 Dec 2026",
@@ -51,21 +98,6 @@
     },
     {
       "date": "30 Nov 2026",
-      "headline": "Estonia's border shutdown with Russia poses dilemma for families",
-      "ai": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "EST",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
       "headline": "What Spain's election means for Europe",
       "ai": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
       "frag": "",
@@ -80,31 +112,18 @@
     },
     {
       "date": "30 Nov 2026",
-      "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "ai": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+      "ai": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "ESP"
+        "EST",
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "29 Nov 2026",
-      "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "ai": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GRC"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "1 Dec 2026",
@@ -122,6 +141,34 @@
     },
     {
       "date": "30 Nov 2026",
+      "headline": "Spain's likely new leader looks to his right as coalition looms",
+      "ai": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "2 Dec 2026",
+      "headline": "Explained: The Channel Islands and the EU",
+      "ai": "What does the UK's new EU deal mean for the Channel Islands?",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Nov 2026",
       "headline": "Who are Spain's People's Party and what do they stand for?",
       "ai": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
       "frag": "",
@@ -133,50 +180,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "29 Nov 2026",
-      "headline": "Why Spain's election is so important",
-      "ai": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "26 Nov 2026",
-      "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-      "ai": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2 Dec 2026",
-      "headline": "Trump Removes Longtime Sanctions on Azerbaijan",
-      "ai": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ARM",
-        "AZE"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html"
     }
   ]
 }
