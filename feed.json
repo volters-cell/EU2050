@@ -1,12 +1,42 @@
 {
-  "feedUpdated": "3 Dec 2026",
-  "syncedAt": "2026-12-03T09:49:29.715Z",
+  "feedUpdated": "4 Dec 2026",
+  "syncedAt": "2026-12-04T16:39:08.611Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 0,
-    "fedTotal": 0
+    "fragTotal": 1,
+    "fedTotal": 1
   },
   "feed": [
+    {
+      "date": "3 Dec 2026",
+      "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "ai": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [
+        "FRA",
+        "GBR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Nov 2026",
+      "headline": "Hopeful. Fearful. Spanish voters divided on poll result",
+      "ai": "Spanish voters have reacted to its election result, with People's Party supporters expressing hope, and those on the left sharing their concerns.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "3 Dec 2026",
       "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
@@ -83,20 +113,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "1 Dec 2026",
-      "headline": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "ai": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "30 Nov 2026",
       "headline": "What Spain's election means for Europe",
       "ai": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
@@ -138,20 +154,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
-      "headline": "Spain's likely new leader looks to his right as coalition looms",
-      "ai": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "2 Dec 2026",
