@@ -1,12 +1,26 @@
 {
-  "feedUpdated": "4 Dec 2026",
-  "syncedAt": "2026-12-04T16:39:08.611Z",
+  "feedUpdated": "5 Dec 2026",
+  "syncedAt": "2026-12-05T16:49:21.169Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 1,
     "fedTotal": 1
   },
   "feed": [
+    {
+      "date": "30 Nov 2026",
+      "headline": "Hopeful. Fearful. Spanish voters divided on poll result",
+      "ai": "Spanish voters have reacted to its election result, with People's Party supporters expressing hope, and those on the left sharing their concerns.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "ESP"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "3 Dec 2026",
       "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
@@ -22,20 +36,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
-      "headline": "Hopeful. Fearful. Spanish voters divided on poll result",
-      "ai": "Spanish voters have reacted to its election result, with People's Party supporters expressing hope, and those on the left sharing their concerns.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "3 Dec 2026",
@@ -81,36 +81,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2 Dec 2026",
-      "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "ai": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "GBR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "1 Dec 2026",
-      "headline": "Trump given ‘magnificent’ rug with his face on it",
-      "ai": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "AZE"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "30 Nov 2026",
@@ -182,6 +152,32 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "4 Dec 2026",
+      "headline": "Christine Lagarde Lands a New Job Running the Davos Forum",
+      "ai": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+    },
+    {
+      "date": "5 Dec 2026",
+      "headline": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+      "ai": "Named after the Frankish ruler Charlemagne, the annual award recognises individuals who have made significant contributions to European unity and cooperation.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties"
     }
   ]
 }
