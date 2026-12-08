@@ -1,12 +1,68 @@
 {
-  "feedUpdated": "7 Dec 2026",
-  "syncedAt": "2026-12-07T21:25:45.441Z",
+  "feedUpdated": "8 Dec 2026",
+  "syncedAt": "2026-12-08T20:01:07.215Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 0,
     "fedTotal": 0
   },
   "feed": [
+    {
+      "date": "8 Dec 2026",
+      "headline": "Far right takes power in German state for first time since World War Two",
+      "ai": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "DEU"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "8 Dec 2026",
+      "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "ai": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "FRA"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "8 Dec 2026",
+      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "ai": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "7 Dec 2026",
+      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+      "ai": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "6 Dec 2026",
       "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
@@ -37,36 +93,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2 Dec 2026",
-      "headline": "Rubio warns Ukraine war risks spreading into other countries",
-      "ai": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL",
-        "UKR"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "2 Dec 2026",
-      "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "ai": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS",
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "30 Nov 2026",
@@ -126,58 +152,34 @@
       "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "30 Nov 2026",
-      "headline": "Who are Spain's People's Party and what do they stand for?",
-      "ai": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "date": "8 Dec 2026",
+      "headline": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "ai": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "7 Dec 2026",
-      "headline": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "ai": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
+        "POL",
+        "UKR",
         "RUS"
       ],
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html"
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
     },
     {
-      "date": "7 Dec 2026",
-      "headline": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-      "ai": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
+      "date": "8 Dec 2026",
+      "headline": "Who is Ulrich Siegmund?",
+      "ai": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "GBR"
+        "DEU"
       ],
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html"
-    },
-    {
-      "date": "4 Dec 2026",
-      "headline": "Christine Lagarde Lands a New Job Running the Davos Forum",
-      "ai": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt"
     }
   ]
 }
