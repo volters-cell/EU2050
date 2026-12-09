@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "8 Dec 2026",
-  "syncedAt": "2026-12-08T20:01:07.215Z",
+  "feedUpdated": "9 Dec 2026",
+  "syncedAt": "2026-12-09T23:05:27.516Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 0,
@@ -9,17 +9,18 @@
   "feed": [
     {
       "date": "8 Dec 2026",
-      "headline": "Far right takes power in German state for first time since World War Two",
-      "ai": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "ai": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "DEU"
+        "EST",
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "8 Dec 2026",
@@ -64,21 +65,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "6 Dec 2026",
-      "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "ai": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA",
-        "ITA"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "7 Dec 2026",
       "headline": "Zelensky warns UK that Russia 'hates you'",
       "ai": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
@@ -93,6 +79,21 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "6 Dec 2026",
+      "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "ai": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "FRA",
+        "ITA"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "30 Nov 2026",
@@ -124,35 +125,36 @@
       "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "1 Dec 2026",
-      "headline": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
-      "ai": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+      "date": "8 Dec 2026",
+      "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "ai": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
+        "DEU"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "9 Dec 2026",
+      "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "ai": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
         "RUS"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html"
     },
     {
-      "date": "2 Dec 2026",
-      "headline": "Explained: The Channel Islands and the EU",
-      "ai": "What does the UK's new EU deal mean for the Channel Islands?",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "8 Dec 2026",
+      "date": "9 Dec 2026",
       "headline": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
       "ai": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
       "frag": "",
