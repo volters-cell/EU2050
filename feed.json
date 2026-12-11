@@ -1,12 +1,68 @@
 {
-  "feedUpdated": "9 Dec 2026",
-  "syncedAt": "2026-12-09T23:05:27.516Z",
+  "feedUpdated": "11 Dec 2026",
+  "syncedAt": "2026-12-11T01:07:05.055Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 0,
-    "fedTotal": 0
+    "fragTotal": 1,
+    "fedTotal": 1
   },
   "feed": [
+    {
+      "date": "10 Dec 2026",
+      "headline": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+      "ai": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [
+        "BEL"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
+    },
+    {
+      "date": "10 Dec 2026",
+      "headline": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+      "ai": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
+    },
+    {
+      "date": "9 Dec 2026",
+      "headline": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "ai": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "8 Dec 2026",
+      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "ai": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "8 Dec 2026",
       "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
@@ -37,50 +93,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "8 Dec 2026",
-      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "ai": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "7 Dec 2026",
-      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
-      "ai": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "7 Dec 2026",
-      "headline": "Zelensky warns UK that Russia 'hates you'",
-      "ai": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "GBR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "6 Dec 2026",
       "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
       "ai": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
@@ -94,35 +106,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
-      "headline": "What Spain's election means for Europe",
-      "ai": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ESP"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Nov 2026",
-      "headline": "Estonia's border shutdown with Russia poses dilemma for families",
-      "ai": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "EST",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "8 Dec 2026",
@@ -139,6 +122,49 @@
       "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "10 Dec 2026",
+      "headline": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+      "ai": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
+    },
+    {
+      "date": "10 Dec 2026",
+      "headline": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "ai": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html"
+    },
+    {
+      "date": "10 Dec 2026",
+      "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+      "ai": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+    },
+    {
       "date": "9 Dec 2026",
       "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
       "ai": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
@@ -152,36 +178,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html"
-    },
-    {
-      "date": "9 Dec 2026",
-      "headline": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-      "ai": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "POL",
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
-    },
-    {
-      "date": "8 Dec 2026",
-      "headline": "Who is Ulrich Siegmund?",
-      "ai": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "DEU"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt"
     }
   ]
 }
