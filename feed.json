@@ -1,12 +1,26 @@
 {
-  "feedUpdated": "11 Dec 2026",
-  "syncedAt": "2026-12-11T01:07:05.055Z",
+  "feedUpdated": "12 Dec 2026",
+  "syncedAt": "2026-12-12T01:10:13.738Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 1,
     "fedTotal": 1
   },
   "feed": [
+    {
+      "date": "11 Dec 2026",
+      "headline": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "ai": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "ITA"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html"
+    },
     {
       "date": "10 Dec 2026",
       "headline": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
@@ -20,20 +34,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
-    },
-    {
-      "date": "10 Dec 2026",
-      "headline": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-      "ai": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
     },
     {
       "date": "9 Dec 2026",
@@ -65,21 +65,6 @@
     },
     {
       "date": "8 Dec 2026",
-      "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "ai": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "EST",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "8 Dec 2026",
       "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
       "ai": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
       "frag": "",
@@ -108,6 +93,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "10 Dec 2026",
+      "headline": "What Russians wanted to know from Putin at his press conference",
+      "ai": "The Russian president answered questions from the public at his annual televised press conference.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "date": "8 Dec 2026",
       "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
       "ai": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
@@ -122,37 +121,9 @@
       "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "10 Dec 2026",
-      "headline": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-      "ai": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-    },
-    {
-      "date": "10 Dec 2026",
-      "headline": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "ai": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html"
-    },
-    {
-      "date": "10 Dec 2026",
-      "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "ai": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+      "date": "11 Dec 2026",
+      "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "ai": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -162,12 +133,26 @@
         "RUS"
       ],
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
     },
     {
-      "date": "9 Dec 2026",
-      "headline": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-      "ai": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+      "date": "11 Dec 2026",
+      "headline": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+      "ai": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "IRL"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"
+    },
+    {
+      "date": "11 Dec 2026",
+      "headline": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "ai": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -177,7 +162,21 @@
         "RUS"
       ],
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html"
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html"
+    },
+    {
+      "date": "11 Dec 2026",
+      "headline": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+      "ai": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html"
     }
   ]
 }
