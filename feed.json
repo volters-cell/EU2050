@@ -1,39 +1,40 @@
 {
   "feedUpdated": "12 Dec 2026",
-  "syncedAt": "2026-12-12T01:10:13.738Z",
+  "syncedAt": "2026-12-12T23:42:10.241Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 1,
-    "fedTotal": 1
+    "fragTotal": 2,
+    "fedTotal": -1
   },
   "feed": [
     {
-      "date": "11 Dec 2026",
-      "headline": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "ai": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "date": "12 Dec 2026",
+      "headline": "Belgium's prime minister resigns after failed budget negotiations",
+      "ai": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "frag": "Reinforces fragmentation",
       "fed": "Delays federal progress",
       "fragWeight": 2,
       "fedWeight": -1,
       "countries": [
-        "ITA"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html"
-    },
-    {
-      "date": "10 Dec 2026",
-      "headline": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-      "ai": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
-      "countries": [
         "BEL"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "12 Dec 2026",
+      "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "ai": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ESP",
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "9 Dec 2026",
@@ -93,32 +94,46 @@
       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "10 Dec 2026",
-      "headline": "What Russians wanted to know from Putin at his press conference",
-      "ai": "The Russian president answered questions from the public at his annual televised press conference.",
+      "date": "12 Dec 2026",
+      "headline": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "ai": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "RUS"
+        "SRB"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
     },
     {
-      "date": "8 Dec 2026",
-      "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "ai": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "date": "12 Dec 2026",
+      "headline": "Deadly Explosion Comes as Serbia Awaits a New Government",
+      "ai": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "DEU"
+        "SRB"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html"
+    },
+    {
+      "date": "12 Dec 2026",
+      "headline": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+      "ai": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "FRA"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
     },
     {
       "date": "11 Dec 2026",
@@ -136,6 +151,20 @@
       "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
     },
     {
+      "date": "12 Dec 2026",
+      "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "ai": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "FRA"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+    },
+    {
       "date": "11 Dec 2026",
       "headline": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
       "ai": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
@@ -148,35 +177,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"
-    },
-    {
-      "date": "11 Dec 2026",
-      "headline": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
-      "ai": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html"
-    },
-    {
-      "date": "11 Dec 2026",
-      "headline": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-      "ai": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html"
     }
   ]
 }
