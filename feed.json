@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "12 Dec 2026",
-  "syncedAt": "2026-12-12T23:42:10.241Z",
+  "feedUpdated": "13 Dec 2026",
+  "syncedAt": "2026-12-13T23:29:23.517Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 2,
@@ -165,18 +165,18 @@
       "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
     },
     {
-      "date": "11 Dec 2026",
-      "headline": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-      "ai": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+      "date": "13 Dec 2026",
+      "headline": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
+      "ai": "Ukrainian President Volodymyr Zelenskyy is a notable absentee from the invite list, with Trump telling reporters on Saturday that the Ukrainian leader \"is not a member of the G20.\"",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "IRL"
+        "UKR"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
     }
   ]
 }
