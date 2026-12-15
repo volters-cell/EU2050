@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "13 Dec 2026",
-  "syncedAt": "2026-12-13T23:29:23.517Z",
+  "feedUpdated": "15 Dec 2026",
+  "syncedAt": "2026-12-15T04:30:44.163Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 2,
-    "fedTotal": -1
+    "fragTotal": 1,
+    "fedTotal": 1
   },
   "feed": [
     {
@@ -20,6 +20,49 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "14 Dec 2026",
+      "headline": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "ai": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+    },
+    {
+      "date": "14 Dec 2026",
+      "headline": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "ai": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "14 Dec 2026",
+      "headline": "Burnham says he will call out Putin if he joins G20 via video",
+      "ai": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "12 Dec 2026",
@@ -51,47 +94,47 @@
       "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "8 Dec 2026",
-      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "ai": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "date": "14 Dec 2026",
+      "headline": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+      "ai": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "UKR"
+        "UKR",
+        "RUS"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
     },
     {
-      "date": "8 Dec 2026",
-      "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "ai": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "date": "15 Dec 2026",
+      "headline": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "ai": "As China bites into European industry, Brussels is racing to keep the continent in business.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "FRA"
+        "BEL"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
     },
     {
-      "date": "6 Dec 2026",
-      "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "ai": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "date": "14 Dec 2026",
+      "headline": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+      "ai": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "FRA",
-        "ITA"
+        "RUS"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
     },
     {
       "date": "12 Dec 2026",
@@ -122,23 +165,9 @@
       "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html"
     },
     {
-      "date": "12 Dec 2026",
-      "headline": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-      "ai": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
-    },
-    {
-      "date": "11 Dec 2026",
-      "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-      "ai": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "date": "14 Dec 2026",
+      "headline": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
+      "ai": "US President Donald Trump has repeatedly expressed his belief that Putin wants to end the war on Ukraine. European leaders used the G20 summit to call on Moscow to do just that.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -147,36 +176,8 @@
         "UKR",
         "RUS"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
-    },
-    {
-      "date": "12 Dec 2026",
-      "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "ai": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
-    },
-    {
-      "date": "13 Dec 2026",
-      "headline": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
-      "ai": "Ukrainian President Volodymyr Zelenskyy is a notable absentee from the invite list, with Trump telling reporters on Saturday that the Ukrainian leader \"is not a member of the G20.\"",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR"
-      ],
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+      "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit"
     }
   ]
 }
