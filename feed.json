@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "15 Dec 2026",
-  "syncedAt": "2026-12-15T04:30:44.163Z",
+  "feedUpdated": "16 Dec 2026",
+  "syncedAt": "2026-12-16T03:28:57.457Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 1,
@@ -8,18 +8,19 @@
   },
   "feed": [
     {
-      "date": "12 Dec 2026",
-      "headline": "Belgium's prime minister resigns after failed budget negotiations",
-      "ai": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "date": "14 Dec 2026",
+      "headline": "Kremlin 'categorically rejects' UK energy grid attack claim",
+      "ai": "Russia \"almost certainly\" carried out a cyber-attack on the British energy sector in June, the UK says.",
       "frag": "Reinforces fragmentation",
       "fed": "Delays federal progress",
       "fragWeight": 2,
       "fedWeight": -1,
       "countries": [
-        "BEL"
+        "GBR",
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "14 Dec 2026",
@@ -36,23 +37,51 @@
       "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
     },
     {
-      "date": "14 Dec 2026",
-      "headline": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-      "ai": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "date": "15 Dec 2026",
+      "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "ai": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "GBR"
+        "DEU"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "14 Dec 2026",
-      "headline": "Burnham says he will call out Putin if he joins G20 via video",
-      "ai": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "date": "15 Dec 2026",
+      "headline": "Israel and EU's top diplomats promise to repair strained relations",
+      "ai": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "8 Dec 2026",
+      "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "ai": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "FRA"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "15 Dec 2026",
+      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "ai": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -62,36 +91,78 @@
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "12 Dec 2026",
-      "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "ai": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "date": "10 Dec 2026",
+      "headline": "What Russians wanted to know from Putin at his press conference",
+      "ai": "The Russian president answered questions from the public at his annual televised press conference.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "ESP",
-        "BEL"
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "9 Dec 2026",
-      "headline": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "ai": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "date": "15 Dec 2026",
+      "headline": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "ai": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "BEL"
+        "RUS"
       ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
+    },
+    {
+      "date": "15 Dec 2026",
+      "headline": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "ai": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
+    },
+    {
+      "date": "15 Dec 2026",
+      "headline": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+      "ai": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html"
+    },
+    {
+      "date": "14 Dec 2026",
+      "headline": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "ai": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
     },
     {
       "date": "14 Dec 2026",
@@ -107,77 +178,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
-    },
-    {
-      "date": "15 Dec 2026",
-      "headline": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "ai": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
-    },
-    {
-      "date": "14 Dec 2026",
-      "headline": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-      "ai": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
-    },
-    {
-      "date": "12 Dec 2026",
-      "headline": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
-      "ai": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "SRB"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
-    },
-    {
-      "date": "12 Dec 2026",
-      "headline": "Deadly Explosion Comes as Serbia Awaits a New Government",
-      "ai": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "SRB"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html"
-    },
-    {
-      "date": "14 Dec 2026",
-      "headline": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
-      "ai": "US President Donald Trump has repeatedly expressed his belief that Putin wants to end the war on Ukraine. European leaders used the G20 summit to call on Moscow to do just that.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit"
     }
   ]
 }
