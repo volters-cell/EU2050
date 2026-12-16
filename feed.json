@@ -1,10 +1,10 @@
 {
   "feedUpdated": "16 Dec 2026",
-  "syncedAt": "2026-12-16T03:28:57.457Z",
+  "syncedAt": "2026-12-16T18:39:18.583Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 1,
-    "fedTotal": 1
+    "fragTotal": 2,
+    "fedTotal": -1
   },
   "feed": [
     {
@@ -23,18 +23,18 @@
       "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "14 Dec 2026",
-      "headline": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-      "ai": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
+      "date": "16 Dec 2026",
+      "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "ai": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "GBR"
+        "BEL"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "15 Dec 2026",
@@ -52,6 +52,20 @@
     },
     {
       "date": "15 Dec 2026",
+      "headline": "Belgium confirms raids on houses linked to DR Congo president",
+      "ai": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "15 Dec 2026",
       "headline": "Israel and EU's top diplomats promise to repair strained relations",
       "ai": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
       "frag": "",
@@ -63,20 +77,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "8 Dec 2026",
-      "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "ai": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "15 Dec 2026",
@@ -94,9 +94,9 @@
       "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "10 Dec 2026",
-      "headline": "What Russians wanted to know from Putin at his press conference",
-      "ai": "The Russian president answered questions from the public at his annual televised press conference.",
+      "date": "16 Dec 2026",
+      "headline": "G20 exposes rifts between Trump and allies on Russia",
+      "ai": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -105,7 +105,33 @@
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "16 Dec 2026",
+      "headline": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+      "ai": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html"
+    },
+    {
+      "date": "16 Dec 2026",
+      "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
+      "ai": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
     },
     {
       "date": "15 Dec 2026",
@@ -149,35 +175,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html"
-    },
-    {
-      "date": "14 Dec 2026",
-      "headline": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-      "ai": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
-    },
-    {
-      "date": "14 Dec 2026",
-      "headline": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
-      "ai": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
     }
   ]
 }
