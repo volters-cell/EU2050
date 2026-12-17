@@ -1,12 +1,41 @@
 {
-  "feedUpdated": "16 Dec 2026",
-  "syncedAt": "2026-12-16T18:39:18.583Z",
+  "feedUpdated": "17 Dec 2026",
+  "syncedAt": "2026-12-17T14:52:14.129Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 2,
-    "fedTotal": -1
+    "fragTotal": 0,
+    "fedTotal": 3
   },
   "feed": [
+    {
+      "date": "17 Dec 2026",
+      "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "ai": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "17 Dec 2026",
+      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "ai": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "14 Dec 2026",
       "headline": "Kremlin 'categorically rejects' UK energy grid attack claim",
@@ -21,6 +50,22 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "16 Dec 2026",
+      "headline": "Latvian security guard jailed for spying for Russia",
+      "ai": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "LVA",
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "16 Dec 2026",
@@ -66,20 +111,6 @@
     },
     {
       "date": "15 Dec 2026",
-      "headline": "Israel and EU's top diplomats promise to repair strained relations",
-      "ai": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "15 Dec 2026",
       "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
       "ai": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
       "frag": "",
@@ -108,6 +139,32 @@
       "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "17 Dec 2026",
+      "headline": "European Central Bank Raises Rates for Third Time This Year",
+      "ai": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+    },
+    {
+      "date": "17 Dec 2026",
+      "headline": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
+      "ai": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html"
+    },
+    {
       "date": "16 Dec 2026",
       "headline": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
       "ai": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
@@ -120,61 +177,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html"
-    },
-    {
-      "date": "16 Dec 2026",
-      "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
-      "ai": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
-    },
-    {
-      "date": "15 Dec 2026",
-      "headline": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-      "ai": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
-    },
-    {
-      "date": "15 Dec 2026",
-      "headline": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
-      "ai": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
-    },
-    {
-      "date": "15 Dec 2026",
-      "headline": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
-      "ai": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html"
     }
   ]
 }
