@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "18 Dec 2026",
-  "syncedAt": "2026-12-18T14:41:02.917Z",
+  "feedUpdated": "19 Dec 2026",
+  "syncedAt": "2026-12-19T13:51:58.965Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 2,
-    "fedTotal": 2
+    "fragTotal": 4,
+    "fedTotal": 1
   },
   "feed": [
     {
@@ -67,6 +67,20 @@
       "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "19 Dec 2026",
+      "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "ai": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "FRA"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+    },
+    {
       "date": "17 Dec 2026",
       "headline": "Sicily to offer €500 a month to stop young people leaving",
       "ai": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
@@ -111,6 +125,20 @@
     },
     {
       "date": "18 Dec 2026",
+      "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "ai": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
+    },
+    {
+      "date": "18 Dec 2026",
       "headline": "Why Europe Struggles to Stop Russia’s Shadow War",
       "ai": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
       "frag": "",
@@ -151,32 +179,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
-    },
-    {
-      "date": "17 Dec 2026",
-      "headline": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "ai": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html"
-    },
-    {
-      "date": "17 Dec 2026",
-      "headline": "European Central Bank Raises Rates for Third Time This Year",
-      "ai": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
     }
   ]
 }
