@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "19 Dec 2026",
-  "syncedAt": "2026-12-19T13:51:58.965Z",
+  "feedUpdated": "20 Dec 2026",
+  "syncedAt": "2026-12-20T14:04:36.394Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 4,
@@ -69,7 +69,7 @@
     {
       "date": "19 Dec 2026",
       "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "ai": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+      "ai": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
       "frag": "Reinforces fragmentation",
       "fed": "Delays federal progress",
       "fragWeight": 2,
@@ -79,6 +79,22 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+    },
+    {
+      "date": "19 Dec 2026",
+      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "ai": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ROU",
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "17 Dec 2026",
@@ -164,21 +180,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
-    },
-    {
-      "date": "17 Dec 2026",
-      "headline": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "ai": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
     }
   ]
 }
