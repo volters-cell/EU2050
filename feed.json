@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "20 Dec 2026",
-  "syncedAt": "2026-12-20T14:04:36.394Z",
+  "feedUpdated": "21 Dec 2026",
+  "syncedAt": "2026-12-21T17:35:11.453Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 4,
-    "fedTotal": 1
+    "fragTotal": 5,
+    "fedTotal": -1
   },
   "feed": [
     {
@@ -21,21 +21,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "17 Dec 2026",
-      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "ai": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "17 Dec 2026",
@@ -140,7 +125,21 @@
       "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "18 Dec 2026",
+      "date": "21 Dec 2026",
+      "headline": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "ai": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
+    },
+    {
+      "date": "21 Dec 2026",
       "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
       "ai": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
       "frag": "",
