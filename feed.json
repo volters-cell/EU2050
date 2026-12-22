@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "21 Dec 2026",
-  "syncedAt": "2026-12-21T17:35:11.453Z",
+  "feedUpdated": "22 Dec 2026",
+  "syncedAt": "2026-12-22T15:34:04.939Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 5,
-    "fedTotal": -1
+    "fragTotal": 6,
+    "fedTotal": -3
   },
   "feed": [
     {
@@ -21,20 +21,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "17 Dec 2026",
-      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "ai": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "14 Dec 2026",
@@ -82,20 +68,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "17 Dec 2026",
-      "headline": "Sicily to offer €500 a month to stop young people leaving",
-      "ai": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ITA"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "date": "15 Dec 2026",
       "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
       "ai": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
@@ -123,6 +95,47 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+      "ai": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "ai": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "6 Weird and Wonderful Jewel-Box Museums in London",
+      "ai": "Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html"
     },
     {
       "date": "21 Dec 2026",
@@ -153,32 +166,19 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
     },
     {
-      "date": "18 Dec 2026",
-      "headline": "Why Europe Struggles to Stop Russia’s Shadow War",
-      "ai": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+      "date": "22 Dec 2026",
+      "headline": "Kremlin-linked sites seed chatbots with false stories, researcher says",
+      "ai": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although he said the election impact is unknown.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "RUS"
+        "FRA",
+        "ESP"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html"
-    },
-    {
-      "date": "18 Dec 2026",
-      "headline": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-      "ai": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says"
     }
   ]
 }
