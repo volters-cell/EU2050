@@ -1,27 +1,12 @@
 {
-  "feedUpdated": "22 Dec 2026",
-  "syncedAt": "2026-12-22T15:34:04.939Z",
+  "feedUpdated": "23 Dec 2026",
+  "syncedAt": "2026-12-23T15:30:53.417Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 6,
-    "fedTotal": -3
+    "fragTotal": 1,
+    "fedTotal": 1
   },
   "feed": [
-    {
-      "date": "17 Dec 2026",
-      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "ai": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
-      "countries": [
-        "ESP",
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
-    },
     {
       "date": "14 Dec 2026",
       "headline": "Kremlin 'categorically rejects' UK energy grid attack claim",
@@ -38,18 +23,45 @@
       "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "19 Dec 2026",
-      "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "ai": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
+      "date": "23 Dec 2026",
+      "headline": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+      "ai": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe.",
+      "frag": "Highlights the limits of national coordination",
+      "fed": "Positive — supports federal integration",
+      "fragWeight": -1,
+      "fedWeight": 2,
+      "countries": [],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "What we know about Ukraine's new ballistic missile",
+      "ai": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "FRA"
+        "UKR",
+        "RUS"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "Man fined €150 for early alarm clock in Austria",
+      "ai": "Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "AUT"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "19 Dec 2026",
@@ -95,6 +107,20 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "22 Dec 2026",
+      "headline": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+      "ai": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "GBR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html"
     },
     {
       "date": "22 Dec 2026",
@@ -150,35 +176,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
-    },
-    {
-      "date": "21 Dec 2026",
-      "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-      "ai": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
-    },
-    {
-      "date": "22 Dec 2026",
-      "headline": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-      "ai": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although he said the election impact is unknown.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "FRA",
-        "ESP"
-      ],
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says"
     }
   ]
 }
