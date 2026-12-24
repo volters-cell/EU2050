@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "23 Dec 2026",
-  "syncedAt": "2026-12-23T15:30:53.417Z",
+  "feedUpdated": "24 Dec 2026",
+  "syncedAt": "2026-12-24T15:26:05.626Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 1,
@@ -35,19 +35,19 @@
       "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
     },
     {
-      "date": "22 Dec 2026",
-      "headline": "What we know about Ukraine's new ballistic missile",
-      "ai": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "date": "23 Dec 2026",
+      "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "ai": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "UKR",
+        "FIN",
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "22 Dec 2026",
@@ -64,20 +64,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "19 Dec 2026",
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "ai": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "date": "22 Dec 2026",
+      "headline": "What we know about Ukraine's new ballistic missile",
+      "ai": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "ROU",
         "UKR",
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "15 Dec 2026",
@@ -93,20 +92,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "16 Dec 2026",
-      "headline": "G20 exposes rifts between Trump and allies on Russia",
-      "ai": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "22 Dec 2026",
@@ -176,6 +161,22 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
+    },
+    {
+      "date": "19 Dec 2026",
+      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "ai": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "ROU",
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
