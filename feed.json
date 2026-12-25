@@ -1,12 +1,26 @@
 {
-  "feedUpdated": "24 Dec 2026",
-  "syncedAt": "2026-12-24T15:26:05.626Z",
+  "feedUpdated": "25 Dec 2026",
+  "syncedAt": "2026-12-25T15:28:38.922Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 1,
-    "fedTotal": 1
+    "fragTotal": 3,
+    "fedTotal": 0
   },
   "feed": [
+    {
+      "date": "24 Dec 2026",
+      "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+      "ai": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "BEL"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+    },
     {
       "date": "14 Dec 2026",
       "headline": "Kremlin 'categorically rejects' UK energy grid attack claim",
@@ -33,6 +47,20 @@
       "countries": [],
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+    },
+    {
+      "date": "24 Dec 2026",
+      "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "ai": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "23 Dec 2026",
@@ -79,6 +107,37 @@
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "25 Dec 2026",
+      "headline": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+      "ai": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "DEU",
+        "SRB",
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
+    },
+    {
+      "date": "24 Dec 2026",
+      "headline": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
+      "ai": "Azerbaijan targets a 40% green electricity rise by 2030, expanding EU, US and regional links.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "AZE",
+        "BEL"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project"
+    },
+    {
       "date": "15 Dec 2026",
       "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
       "ai": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
@@ -118,65 +177,6 @@
       "countries": [],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
-    },
-    {
-      "date": "22 Dec 2026",
-      "headline": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "ai": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
-    },
-    {
-      "date": "22 Dec 2026",
-      "headline": "6 Weird and Wonderful Jewel-Box Museums in London",
-      "ai": "Make a literary pilgrimage to Charles Dickens’s home, admire fans adorned by Gauguin and Dalí, or explore centuries’ worth of anatomical curiosities.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "GBR"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/travel/hidden-gem-museums-london.html"
-    },
-    {
-      "date": "21 Dec 2026",
-      "headline": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-      "ai": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "BEL"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html"
-    },
-    {
-      "date": "19 Dec 2026",
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "ai": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "ROU",
-        "UKR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
