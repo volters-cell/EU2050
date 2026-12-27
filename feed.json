@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "26 Dec 2026",
-  "syncedAt": "2026-12-26T14:40:50.478Z",
+  "feedUpdated": "27 Dec 2026",
+  "syncedAt": "2026-12-27T15:04:27.296Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 3,
@@ -49,9 +49,9 @@
       "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
     },
     {
-      "date": "23 Dec 2026",
-      "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "ai": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "date": "26 Dec 2026",
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "ai": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -61,7 +61,7 @@
         "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "22 Dec 2026",
@@ -105,6 +105,21 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "27 Dec 2026",
+      "headline": "Will Serbia’s New Government Take On Russia?",
+      "ai": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "SRB",
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
     },
     {
       "date": "25 Dec 2026",
@@ -154,34 +169,19 @@
       "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
     },
     {
-      "date": "24 Dec 2026",
-      "headline": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
-      "ai": "Azerbaijan targets a 40% green electricity rise by 2030, expanding EU, US and regional links.",
+      "date": "26 Dec 2026",
+      "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+      "ai": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "AZE",
-        "BEL"
+        "FRA",
+        "UKR"
       ],
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project"
-    },
-    {
-      "date": "15 Dec 2026",
-      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "ai": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
     }
   ]
 }
