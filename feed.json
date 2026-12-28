@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "27 Dec 2026",
-  "syncedAt": "2026-12-27T15:04:27.296Z",
+  "feedUpdated": "28 Dec 2026",
+  "syncedAt": "2026-12-28T18:34:26.302Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 3,
-    "fedTotal": 0
+    "fragTotal": 2,
+    "fedTotal": -1
   },
   "feed": [
     {
@@ -22,31 +22,18 @@
       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "14 Dec 2026",
-      "headline": "Kremlin 'categorically rejects' UK energy grid attack claim",
-      "ai": "Russia \"almost certainly\" carried out a cyber-attack on the British energy sector in June, the UK says.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
+      "date": "28 Dec 2026",
+      "headline": "Serbia's student-led movement declares victory in presidential election",
+      "ai": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
       "countries": [
-        "GBR",
-        "RUS"
+        "SRB"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "23 Dec 2026",
-      "headline": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-      "ai": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe.",
-      "frag": "Highlights the limits of national coordination",
-      "fed": "Positive — supports federal integration",
-      "fragWeight": -1,
-      "fedWeight": 2,
-      "countries": [],
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "26 Dec 2026",
@@ -107,9 +94,9 @@
       "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "headline": "Will Serbia’s New Government Take On Russia?",
-      "ai": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "ai": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -154,9 +141,23 @@
       "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
     },
     {
-      "date": "24 Dec 2026",
-      "headline": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "ai": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "date": "28 Dec 2026",
+      "headline": "EU urges Trump to show restraint after US strikes on Cuba",
+      "ai": "EU leaders Ursula von der Leyen and António Costa have called for restraint following US strikes on Cuba, with the European Council president warning against violating international law.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "BEL"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+    },
+    {
+      "date": "28 Dec 2026",
+      "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+      "ai": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
@@ -165,23 +166,24 @@
         "UKR",
         "RUS"
       ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
     },
     {
-      "date": "26 Dec 2026",
-      "headline": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-      "ai": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
+      "date": "28 Dec 2026",
+      "headline": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+      "ai": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "FRA",
-        "UKR"
+        "SVK",
+        "RUS",
+        "BEL"
       ],
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
     }
   ]
 }
