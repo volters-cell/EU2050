@@ -1,12 +1,26 @@
 {
-  "feedUpdated": "29 Dec 2026",
-  "syncedAt": "2026-12-29T16:13:33.294Z",
+  "feedUpdated": "30 Dec 2026",
+  "syncedAt": "2026-12-30T16:18:31.151Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 2,
-    "fedTotal": -1
+    "fragTotal": 4,
+    "fedTotal": -2
   },
   "feed": [
+    {
+      "date": "30 Dec 2026",
+      "headline": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+      "ai": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+      "frag": "Reinforces fragmentation",
+      "fed": "Delays federal progress",
+      "fragWeight": 2,
+      "fedWeight": -1,
+      "countries": [
+        "FRA"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
+    },
     {
       "date": "24 Dec 2026",
       "headline": "Belgium's king uses Christmas message to call for end to political crisis",
@@ -22,6 +36,21 @@
       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "30 Dec 2026",
+      "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
+      "ai": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "date": "28 Dec 2026",
       "headline": "Putin admits Russian cruise missile entered Finnish airspace",
       "ai": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
@@ -35,20 +64,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "28 Dec 2026",
-      "headline": "What Russia thinks of US strikes on Cuba",
-      "ai": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "28 Dec 2026",
@@ -95,18 +110,47 @@
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "date": "24 Dec 2026",
-      "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "ai": "It follows calls from the Ukrainian President and several European countries for a longer ceasefire.",
+      "date": "29 Dec 2026",
+      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "ai": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "UKR"
+        "FIN",
+        "RUS"
       ],
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "28 Dec 2026",
+      "headline": "What Russia thinks of US strikes on Cuba",
+      "ai": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "date": "30 Dec 2026",
+      "headline": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "ai": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "RUS"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
     },
     {
       "date": "28 Dec 2026",
@@ -124,65 +168,19 @@
       "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
     },
     {
-      "date": "25 Dec 2026",
-      "headline": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "ai": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "date": "30 Dec 2026",
+      "headline": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+      "ai": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "FIN",
-        "UKR",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-    },
-    {
-      "date": "25 Dec 2026",
-      "headline": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "ai": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "DEU",
-        "SRB",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
-    },
-    {
-      "date": "28 Dec 2026",
-      "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-      "ai": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
+        "TUR",
         "RUS"
       ],
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
-    },
-    {
-      "date": "22 Dec 2026",
-      "headline": "Man fined €150 for early alarm clock in Austria",
-      "ai": "Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "AUT"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
     }
   ]
 }
