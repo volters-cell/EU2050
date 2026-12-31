@@ -1,6 +1,6 @@
 {
-  "feedUpdated": "30 Dec 2026",
-  "syncedAt": "2026-12-30T16:18:31.151Z",
+  "feedUpdated": "31 Dec 2026",
+  "syncedAt": "2026-12-31T15:59:02.233Z",
   "momentum": {
     "storyCount": 12,
     "fragTotal": 4,
@@ -34,21 +34,6 @@
       ],
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "date": "30 Dec 2026",
-      "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
-      "ai": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "28 Dec 2026",
@@ -110,6 +95,21 @@
       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "30 Dec 2026",
+      "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
+      "ai": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "date": "29 Dec 2026",
       "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "ai": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
@@ -139,6 +139,20 @@
       "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "31 Dec 2026",
+      "headline": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "ai": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "DEU"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html"
+    },
+    {
       "date": "30 Dec 2026",
       "headline": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
       "ai": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
@@ -151,21 +165,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
-    },
-    {
-      "date": "28 Dec 2026",
-      "headline": "Will Serbia’s New Government Take On Russia?",
-      "ai": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-      "frag": "",
-      "fed": "",
-      "fragWeight": 0,
-      "fedWeight": 0,
-      "countries": [
-        "SRB",
-        "RUS"
-      ],
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
     },
     {
       "date": "30 Dec 2026",
