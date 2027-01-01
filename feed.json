@@ -1,10 +1,10 @@
 {
-  "feedUpdated": "31 Dec 2026",
-  "syncedAt": "2026-12-31T15:59:02.233Z",
+  "feedUpdated": "1 Jan 2027",
+  "syncedAt": "2027-01-01T16:22:17.117Z",
   "momentum": {
     "storyCount": 12,
-    "fragTotal": 4,
-    "fedTotal": -2
+    "fragTotal": 2,
+    "fedTotal": -1
   },
   "feed": [
     {
@@ -20,20 +20,6 @@
       ],
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
-    },
-    {
-      "date": "24 Dec 2026",
-      "headline": "Belgium's king uses Christmas message to call for end to political crisis",
-      "ai": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "frag": "Reinforces fragmentation",
-      "fed": "Delays federal progress",
-      "fragWeight": 2,
-      "fedWeight": -1,
-      "countries": [
-        "BEL"
-      ],
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
     },
     {
       "date": "28 Dec 2026",
@@ -139,6 +125,20 @@
       "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "date": "1 Jan 2027",
+      "headline": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "ai": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "frag": "",
+      "fed": "",
+      "fragWeight": 0,
+      "fedWeight": 0,
+      "countries": [
+        "UKR"
+      ],
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
+    },
+    {
       "date": "31 Dec 2026",
       "headline": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
       "ai": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
@@ -167,19 +167,18 @@
       "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
     },
     {
-      "date": "30 Dec 2026",
-      "headline": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
-      "ai": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
+      "date": "1 Jan 2027",
+      "headline": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+      "ai": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
       "frag": "",
       "fed": "",
       "fragWeight": 0,
       "fedWeight": 0,
       "countries": [
-        "TUR",
-        "RUS"
+        "FRA"
       ],
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+      "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
     }
   ]
 }
